@@ -92,6 +92,9 @@ end, {
   desc = "Compile to PDF and preview (optionally with temporary template)"
 })
 
+```
+
+
 ## 使用方法
 
     设置全局模板：:PanT soma
